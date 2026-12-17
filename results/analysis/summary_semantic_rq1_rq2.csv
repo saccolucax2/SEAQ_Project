@@ -1,0 +1,4 @@
+model,correct,correct_pct,partially_correct,partial_pct,incorrect,incorrect_pct,sci_per_correct_policy_g
+qwen2.5-coder:7b,27,90.0,3,10.0,0,0.0,0.4147
+llama3.1:8b,17,56.7,9,30.0,4,13.3,0.8191
+qwen2.5-coder:3b,14,46.7,8,26.7,8,26.7,0.3928

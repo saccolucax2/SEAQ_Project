@@ -1,0 +1,13 @@
+neo4j
+faiss-cpu
+sentence-transformers
+openai
+python-dotenv
+requests
+pandas
+openpyxl
+numpy
+tqdm
+psutil
+codecarbon
+jupyter

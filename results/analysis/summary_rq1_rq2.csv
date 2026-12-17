@@ -1,0 +1,4 @@
+model,total_requests,initial_valid,initial_valid_pct,final_valid,final_valid_pct,repair_attempts,total_retries,repaired_ok,e2e_mean_sec,e2e_median_sec,gen_tps_mean,energy_mean_joules,sci_mean_g,sec_per_valid_policy,joules_per_valid_policy,sci_per_valid_policy_g,ram_steady_median_mb,ram_steady_median_gb,ram_drift_mb
+qwen2.5-coder:7b,30,30,100.0,30,100.0,0,0,0,87.07,79.74,4.38,2098.46,0.3732,87.07,2098.46,0.3732,6840.31,6.68,2751.59
+llama3.1:8b,30,27,90.0,27,90.0,3,9,0,108.26,90.75,3.67,2611.67,0.4642,120.29,2901.85,0.5158,10097.0,9.86,5824.35
+qwen2.5-coder:3b,30,25,83.33,25,83.33,5,15,0,42.53,37.78,9.54,1038.27,0.1833,51.04,1245.92,0.22,3565.5,3.48,1384.26

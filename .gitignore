@@ -1,0 +1,11 @@
+# Chiavi / ambienti
+.env
+**/.env
+
+# Cache Python e indici locali rigenerabili
+__pycache__/
+*.pyc
+results/local_indexes/
+*.log
+
+replication_package/
